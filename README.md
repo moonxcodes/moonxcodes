@@ -1,6 +1,6 @@
 ## Hi, I'm Manisha 👋
 # 💫 About Me:
-Computer Science student at Bennett University/SCSET<br>Exploring Neural Networks, NLP, and Deep Learning.<br>Intrested in intersection of AI and Financial Technology.<br>
+Computer Science student at Bennett University/SCSET<br>Intrested in intersection of AI and Financial Technology.<br>
 
 
 ## 🌐 Socials:
